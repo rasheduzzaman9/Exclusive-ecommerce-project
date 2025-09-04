@@ -23,14 +23,14 @@ const AtToCart = ({ number }) => {
           </div>
           <div>
             {
-              productCart.map((item, idx) => (
+             // productCart.map((item, idx) => (
                 <CartItem
-                  key={idx}
-                  img={item.thumbnail}
-                  title={item.title}
-                  price={item.price}
+                  //key={idx}
+                 // img={item.thumbnail}
+                  //title={item.title}
+                  //price={item.price}
                   // total={item.price * ('number' in item ? item.number : 3)}
-                  total={item.price * 2}
+                  //total={item.price * 2}
                 />
               ))
             }
